@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "695815511883",
+    "project_id": "vote-me-app-b914a",
+    "storage_bucket": "vote-me-app-b914a.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:695815511883:android:534e876d4c84100d1692ce",
+        "android_client_info": {
+          "package_name": "com.example.app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAuCkovEiHv0QfdsHQ7jn4NMZzKSC8JbKk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:695815511883:android:6de45a696eefa4be1692ce",
+        "android_client_info": {
+          "package_name": "com.example.demo_app2"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAuCkovEiHv0QfdsHQ7jn4NMZzKSC8JbKk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
